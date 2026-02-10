@@ -18,23 +18,23 @@ export default function DemoPage() {
 			<section className="space-y-4">
 				<h2 className="text-2xl font-bold underline decoration-4">Buttons</h2>
 				<div className="flex flex-wrap gap-4">
-					<Button variant="default">
+					<Button className="rounded-lg" variant="default">
 						<i className="hn hn-star" /> Default Button
 					</Button>
-					<Button variant="secondary">
+					<Button className="rounded-lg" variant="secondary">
 						<i className="hn hn-cog" /> Secondary
 					</Button>
-					<Button variant="outline">
+					<Button className="rounded-lg" variant="outline">
 						<i className="hn hn-search" /> Outline
 					</Button>
-					<Button variant="destructive">
+					<Button className="rounded-lg" variant="destructive">
 						<i className="hn hn-trash" /> Destructive
 					</Button>
 				</div>
 			</section>
 
 			<section className="grid grid-cols-1 md:grid-cols-2 gap-8">
-				<Card className="border-4 border-black shadow-neo-lg rounded-none">
+				<Card className="border-4 border-black shadow-neo-lg rounded-lg">
 					<CardHeader>
 						<CardTitle className="text-2xl font-bold flex items-center gap-2">
 							<i className="hn hn-info-circle" /> Neobrutalism Card
@@ -56,11 +56,11 @@ export default function DemoPage() {
 						</div>
 					</CardContent>
 					<CardFooter>
-						<Button className="w-full">Action Button</Button>
+						<Button className="w-full rounded-lg">Action Button</Button>
 					</CardFooter>
 				</Card>
 
-				<Card className="border-4 border-black shadow-neo-lg rounded-none bg-yellow-300">
+				<Card className="border-4 border-black shadow-neo-lg rounded-lg bg-yellow-300">
 					<CardHeader>
 						<CardTitle className="text-2xl font-bold">Vibrant Colors</CardTitle>
 						<CardDescription className="text-black font-bold">
@@ -74,7 +74,7 @@ export default function DemoPage() {
 						</p>
 					</CardContent>
 					<CardFooter>
-						<Button variant="outline" className="w-full bg-white">
+						<Button variant="outline" className="w-full bg-white rounded-lg">
 							Get Started
 						</Button>
 					</CardFooter>
